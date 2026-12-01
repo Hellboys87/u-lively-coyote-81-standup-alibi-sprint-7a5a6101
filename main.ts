@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Sorry I missed standup — my cat walked across my keyboard, unmuted herself, and answered the sprint update better than I ever have.";
+  "Sorry I missed standup — my cat walked across my keyboard, unmuted herself, and volunteered me for the weekend deploy.";
 
 if (LINE.length === 0 || LINE.length > 180) {
   throw new Error(`entry must be 1-180 characters, got ${LINE.length}`);

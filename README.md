@@ -4,7 +4,7 @@
 
 # Standup Alibi Sprint
 
-One line, one excuse: the cat walked across the keyboard, unmuted herself on the standup call, and delivered the sprint update — apparently better than the human ever has. The alibi works because the twist flips the blame from oversleeping to being outperformed by a pet mid-meeting.
+One line, one excuse: the cat walked across the keyboard, unmuted herself on the standup call, and volunteered her human for the weekend deploy before he could stop her. The alibi works because the twist turns a missed meeting into a worse punishment — the pet didn't just cover for him, she committed him to weekend work.
 
 ## Run it
 
